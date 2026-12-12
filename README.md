@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/laghab/laghab/main/profile.svg?v=1796995177" alt="Raghav Daksh — profile" width="100%" />
+  <img src="https://raw.githubusercontent.com/laghab/laghab/main/profile.svg?v=1797081916" alt="Raghav Daksh — profile" width="100%" />
 </div>
 
 <p align="center">
